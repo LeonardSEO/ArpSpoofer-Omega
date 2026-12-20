@@ -88,7 +88,7 @@ It operates asynchronously alongside the main attack loop.
 ---
 
 ## 📜 Legal & Licensing
-Distributed under the **MIT License**. Original development by **LeonardSEO**.
+LeonardSEO’s original contributions are licensed under [MITNC-1.0](LICENSE). Upstream material remains under [MIT](LICENSE).
 *Project references: RFC 5227, IEEE 802.3, Microchip Data Sheets.*
 
 ---
